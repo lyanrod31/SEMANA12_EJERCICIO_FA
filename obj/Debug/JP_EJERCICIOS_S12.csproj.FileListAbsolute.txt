@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\8454_semana12\JP_EJERCICIOS_S12\bin\Debug\JP_EJERCICIOS_S12.exe.config
+C:\Users\UPN\Desktop\8454_semana12\JP_EJERCICIOS_S12\bin\Debug\JP_EJERCICIOS_S12.exe
+C:\Users\UPN\Desktop\8454_semana12\JP_EJERCICIOS_S12\bin\Debug\JP_EJERCICIOS_S12.pdb
+C:\Users\UPN\Desktop\8454_semana12\JP_EJERCICIOS_S12\obj\Debug\JP_EJERCICIOS_S12.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\8454_semana12\JP_EJERCICIOS_S12\obj\Debug\JP_EJERCICIOS_S12.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\8454_semana12\JP_EJERCICIOS_S12\obj\Debug\JP_EJERCICIOS_S12.exe
+C:\Users\UPN\Desktop\8454_semana12\JP_EJERCICIOS_S12\obj\Debug\JP_EJERCICIOS_S12.pdb
+C:\Users\UPN\Desktop\8454_semana12\JP_EJERCICIOS_S12\obj\Debug\JP_EJERCICIOS_S12.exe.config
